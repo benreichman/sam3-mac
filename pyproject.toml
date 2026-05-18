@@ -1,0 +1,34 @@
+[project]
+name = "sam3-mac"
+version = "0.1.0"
+description = "Run Meta's SAM 3 on macOS (Apple Silicon MPS or CPU). No triton, no CUDA, no fork."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ben Reichman" }]
+requires-python = ">=3.10"
+keywords = ["sam3", "sam", "segmentation", "macos", "apple-silicon", "mps", "meta", "facebookresearch"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.7",
+    "numpy",
+    "pillow",
+]
+
+[project.urls]
+"Source" = "https://github.com/benreichman/sam3-mac"
+"Issues" = "https://github.com/benreichman/sam3-mac/issues"
+"SAM 3" = "https://github.com/facebookresearch/sam3"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sam3_mac*"]
